@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AR Tetris (Web)</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <div class="title">AR TETRIS</div>
+        <div class="subtitle mono" id="topStatus">Starting…</div>
+      </header>
+
+      <main class="stage">
+        <div class="panel">
+          <video id="video" playsinline muted></video>
+          <canvas id="canvas"></canvas>
+          <div class="hud" id="hud"></div>
+        </div>
+      </main>
+
+      <footer class="foot">
+        <div class="mono" id="status">Loading…</div>
+      </footer>
+    </div>
+
+    <script type="module" src="{% static 'game.js' %}"></script>
+  </body>
+</html>
